@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+
+- Keep the single-route landing page's sections in `src/components/viabiliza/` and its offer and calculation rules in `src/lib/viabiliza.ts` so copy and pricing stay independent from presentation.
